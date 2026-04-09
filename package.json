@@ -1,5 +1,5 @@
 {
-  "name": "@translated/lara-mcp",
+  "name": "@calebho/lara-mcp",
   "version": "0.0.11",
   "description": "Lara API official MCP server",
   "author": {
@@ -10,7 +10,7 @@
   "homepage": "https://laratranslate.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/translated/lara-mcp.git"
+    "url": "git+https://github.com/calebho/lara-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/translated/lara-mcp/issues"
